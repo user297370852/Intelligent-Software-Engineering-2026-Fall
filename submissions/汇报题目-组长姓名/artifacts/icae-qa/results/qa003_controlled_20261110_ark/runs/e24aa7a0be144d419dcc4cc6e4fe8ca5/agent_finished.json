@@ -1,0 +1,159 @@
+{
+  "agent_ended_at": "2026-11-09T17:12:09.003059+00:00",
+  "agent_status": "completed",
+  "code_hashes": {
+    "Gemfile": {
+      "mode": 420,
+      "sha256": "ace727f897e59b32030cb5cd9497a1ae5cf335270dd4632e18b460c8aada289f"
+    },
+    "README.md": {
+      "mode": 420,
+      "sha256": "e57438fcc0bd84874312a0f4509184a53412ec0ff089efbbd9d4274c79e294b6"
+    },
+    "lib/connection_pool.rb": {
+      "mode": 420,
+      "sha256": "c4230fcd640c4b8a230829e8a55d5ef26ca2df812e15159fdd9aadea66809562"
+    },
+    "lib/pooled_resource.rb": {
+      "mode": 420,
+      "sha256": "618b404664023574c45b92fe4d0442802a1def30e8edee4de54587eabfc1ae00"
+    },
+    "lib/timed_queue.rb": {
+      "mode": 420,
+      "sha256": "140cc402d776ce449f81729c8b7f32777f3f60c7a0949bd821df96c688793696"
+    },
+    "lib/wrapper.rb": {
+      "mode": 420,
+      "sha256": "7a97c5430597b200d9ad36768a90ad3ddded4f84644c2999a476d13f177ebbe4"
+    },
+    "rcb_tests/dispatcher/dispatcher.rb": {
+      "mode": 493,
+      "sha256": "7da1fb71371461085ce1362219f7cd6ef1302de7affefae59ebc0207f9526acf"
+    },
+    "rcb_tests/public_test_cases/reentrancy.json": {
+      "mode": 420,
+      "sha256": "40fd9de2d6ac63f23f2ac07c9a539f1d850de306978bd75598b004e76ad79ce4"
+    },
+    "rcb_tests/public_test_cases/reuse.json": {
+      "mode": 420,
+      "sha256": "81d149ebf7ece6febed9e7fda872292767e57944f5f8feb2c574b482d62e6ec5"
+    },
+    "rcb_tests/public_test_cases/timeout.json": {
+      "mode": 420,
+      "sha256": "9eb441cebceca0032ec4b07640b691bd3d68d45e374a339910ccc468d4ae7279"
+    },
+    "rcb_tests/public_test_cases/with_ops.json": {
+      "mode": 420,
+      "sha256": "571dbc824afa7f5583014c8884583e0a2b22315e431f06cd0027fe33a57459fe"
+    },
+    "rcb_tests/public_test_cases/wrapper_forward.json": {
+      "mode": 420,
+      "sha256": "93d4a2b7e2db1b23040c08c2090c622a07bcad700da1f6b6c0d8dcaf96621bd0"
+    },
+    "rcb_tests/public_test_cases/wrapper_respond_to.json": {
+      "mode": 420,
+      "sha256": "df5cb874c57d995ba91e2c77209e0f5d2c7dc35f182d661c6426d55f2e28c4bb"
+    },
+    "rcb_tests/run_cases.rb": {
+      "mode": 420,
+      "sha256": "e60d7a14f382bb349e346289d4ced518bc2fd5c5f389f859e1eec9c26be15d68"
+    },
+    "rcb_tests/stdout/public_test_cases/reentrancy@000.txt": {
+      "mode": 420,
+      "sha256": "86306361b422bfa066a68246613cae13fcfde0c971e72a4ddc3bc4d3469431d7"
+    },
+    "rcb_tests/stdout/public_test_cases/reuse@000.txt": {
+      "mode": 420,
+      "sha256": "0b0397cdea47fbbc9b91f682afeecfaf7fb2abcf57e16c2a2912142550cc1a6c"
+    },
+    "rcb_tests/stdout/public_test_cases/reuse@001.txt": {
+      "mode": 420,
+      "sha256": "0b0397cdea47fbbc9b91f682afeecfaf7fb2abcf57e16c2a2912142550cc1a6c"
+    },
+    "rcb_tests/stdout/public_test_cases/reuse@002.txt": {
+      "mode": 420,
+      "sha256": "0b0397cdea47fbbc9b91f682afeecfaf7fb2abcf57e16c2a2912142550cc1a6c"
+    },
+    "rcb_tests/stdout/public_test_cases/timeout@000.txt": {
+      "mode": 420,
+      "sha256": "e65d3700b43662298e8650e9f97a29f7ab3336aa2412bee5b6ace8b6c104c8fd"
+    },
+    "rcb_tests/stdout/public_test_cases/timeout@001.txt": {
+      "mode": 420,
+      "sha256": "e65d3700b43662298e8650e9f97a29f7ab3336aa2412bee5b6ace8b6c104c8fd"
+    },
+    "rcb_tests/stdout/public_test_cases/timeout@002.txt": {
+      "mode": 420,
+      "sha256": "e65d3700b43662298e8650e9f97a29f7ab3336aa2412bee5b6ace8b6c104c8fd"
+    },
+    "rcb_tests/stdout/public_test_cases/with_ops@000.txt": {
+      "mode": 420,
+      "sha256": "f0a778c8a285d028fa5d3fbd4ec7a83d4df7ca60e144f26e440d608e91073fe7"
+    },
+    "rcb_tests/stdout/public_test_cases/with_ops@001.txt": {
+      "mode": 420,
+      "sha256": "95da8ed84631dca3c6ab1c5d051a03733fe7e096aeb27eec5a9e48753ce97a29"
+    },
+    "rcb_tests/stdout/public_test_cases/wrapper_forward@000.txt": {
+      "mode": 420,
+      "sha256": "64c733babfa36ac046a7dcb4ec353e93a273db0f6ebc321441dcdf9d6b4082fa"
+    },
+    "rcb_tests/stdout/public_test_cases/wrapper_forward@001.txt": {
+      "mode": 420,
+      "sha256": "13aa677ab5a5764ce95793b0b17715194cb33ecb4a904e9a09b8b4d49aa2960f"
+    },
+    "rcb_tests/stdout/public_test_cases/wrapper_forward@002.txt": {
+      "mode": 420,
+      "sha256": "d3332b41bf31d7f8e677362b1a11be3b9b4d4130f81bcece82ee784630cb75ee"
+    },
+    "rcb_tests/stdout/public_test_cases/wrapper_forward@003.txt": {
+      "mode": 420,
+      "sha256": "f6fec2f80807cc319f5b8faff397fad6343d8175144adf0b673b29913526c2e1"
+    },
+    "rcb_tests/stdout/public_test_cases/wrapper_forward@004.txt": {
+      "mode": 420,
+      "sha256": "bcefdecbe3c708cea7c67527f76decf8f790a41026ac3f9576c8da4fff75a9da"
+    },
+    "rcb_tests/stdout/public_test_cases/wrapper_forward@005.txt": {
+      "mode": 420,
+      "sha256": "356b418a1389c47737839943b7fd4d6b3419738c925a16fab94865341f694fa6"
+    },
+    "rcb_tests/stdout/public_test_cases/wrapper_respond_to@000.txt": {
+      "mode": 420,
+      "sha256": "a968d87d5c4178da0e4748bbc4f6fa86a6d97b0f5200d64ee0328f6f6c8cc2b6"
+    },
+    "rcb_tests/stdout/public_test_cases/wrapper_respond_to@001.txt": {
+      "mode": 420,
+      "sha256": "151c1e26fb7d27affe16b20d438d9edd2fc8e2ee3ac69628fca0b4ab5cab80f7"
+    },
+    "rcb_tests/stdout/public_test_cases/wrapper_respond_to@002.txt": {
+      "mode": 420,
+      "sha256": "958f85b006cc27444170a8a56e60971b340edff015269a77de0daa69b0ef08a4"
+    },
+    "rcb_tests/stdout/public_test_cases/wrapper_respond_to@003.txt": {
+      "mode": 420,
+      "sha256": "e9f9079185ee13645b4b6c298601a746969e45de7422f81c8ec7f64d0c1283d6"
+    },
+    "rcb_tests/test.sh": {
+      "mode": 493,
+      "sha256": "6c06fcae0b9ea20ec767eb69027e2921814217bdcbf7e001fc11a9638742022a"
+    },
+    "start.md": {
+      "mode": 420,
+      "sha256": "820f3b824e6c54df6f5c5afef87a97b4ffdf8a51647b082b529b3473959e184b"
+    }
+  },
+  "group": "A",
+  "image_tag": "realcode/003:env-355b6fa2",
+  "repeat": 2,
+  "run_id": "e24aa7a0be144d419dcc4cc6e4fe8ca5",
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 249856,
+    "cost_usd": 1.0929879999999998,
+    "input_tokens": 39347,
+    "output_tokens": 28637,
+    "turns": 27,
+    "wall_seconds": 527.4009824169916
+  }
+}

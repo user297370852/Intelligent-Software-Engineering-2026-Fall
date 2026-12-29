@@ -1,0 +1,22 @@
+{
+  "enhanced": {
+    "passed": 14,
+    "rate": 0.7777777777777778,
+    "total": 18
+  },
+  "hidden": {
+    "passed": 6,
+    "rate": 0.75,
+    "total": 8
+  },
+  "overall_hidden_enhanced": {
+    "passed": 20,
+    "rate": 0.7692307692307693,
+    "total": 26
+  },
+  "public_visible": {
+    "passed": 4,
+    "rate": 0.6666666666666666,
+    "total": 6
+  }
+}

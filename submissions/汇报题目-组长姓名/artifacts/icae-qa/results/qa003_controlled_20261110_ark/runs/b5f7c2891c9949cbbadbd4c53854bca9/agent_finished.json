@@ -1,0 +1,159 @@
+{
+  "agent_ended_at": "2026-11-09T17:20:28.785049+00:00",
+  "agent_status": "completed",
+  "code_hashes": {
+    "Gemfile": {
+      "mode": 420,
+      "sha256": "590d5a67cdd25e48ce56714af4e6bd3728af602dcadfd2c988cb541fb112d8af"
+    },
+    "README.md": {
+      "mode": 420,
+      "sha256": "af6ac2c7b938fd3c00c02c300d9d79e06a2c18e82f806fe4a53d43bcc968a506"
+    },
+    "lib/connection_pool.rb": {
+      "mode": 420,
+      "sha256": "b267bab2cfb83007be0e0c6c0b51319c30cea95b8d2fcfae94a3a238311419e6"
+    },
+    "lib/mock_resource.rb": {
+      "mode": 420,
+      "sha256": "29ba81e99e35ef431f7352046ab38b1754531d640fe598cfe6a122404c5c3222"
+    },
+    "lib/pool_core.rb": {
+      "mode": 420,
+      "sha256": "676642cd0ca0d59ef01f92bf7a218bb775027d640a2e503fb74e3ef625fec0b7"
+    },
+    "lib/timed_queue.rb": {
+      "mode": 420,
+      "sha256": "94541869bb4e52f40099c54b9dc83ca5d3ae50a32664467266b56e23f2c64bdc"
+    },
+    "lib/wrapper.rb": {
+      "mode": 420,
+      "sha256": "c3e541b257cea52a36c1675bc3fafca6664247511453f9f5b267331089292728"
+    },
+    "rcb_tests/dispatcher/dispatcher.rb": {
+      "mode": 420,
+      "sha256": "24717d0a803cee669f620a5ec606b656b47650414871e763d76f1743cd3079e9"
+    },
+    "rcb_tests/dispatcher/run_cases.rb": {
+      "mode": 420,
+      "sha256": "2744f2554da2dd5c5626483879acc0b241c1e36ddbee9ab54e2b8c57e9a2db61"
+    },
+    "rcb_tests/public_test_cases/borrow.json": {
+      "mode": 420,
+      "sha256": "f0bb32d543a3dc557eb5a2ee1498c1263dfc93edf07533c5efe86833179942ab"
+    },
+    "rcb_tests/public_test_cases/edge_cases.json": {
+      "mode": 420,
+      "sha256": "bd8f24235460b77e3e6afe993e0d2136e5cfcf336de6028ae10920fe19b15184"
+    },
+    "rcb_tests/public_test_cases/error_in_block.json": {
+      "mode": 420,
+      "sha256": "50d0c624b7de6c941405b40ac145614162678991a8e1098129b91eccb1b1c17e"
+    },
+    "rcb_tests/public_test_cases/reentrancy.json": {
+      "mode": 420,
+      "sha256": "e1473bc3eef72a1266962d228532a411d0f9550939d11cd9361a8fa8ff93b21d"
+    },
+    "rcb_tests/public_test_cases/sequential_reuse.json": {
+      "mode": 420,
+      "sha256": "91db17f143c5d459839de9926333715f17cd8b493344d314f5a9b5919822264e"
+    },
+    "rcb_tests/public_test_cases/timeout.json": {
+      "mode": 420,
+      "sha256": "0c1616d528497c77269667ba9f153648bf6848f0489459dc678f5226ed520f1d"
+    },
+    "rcb_tests/public_test_cases/wrapper_forward.json": {
+      "mode": 420,
+      "sha256": "f27c706b9a1f168deffd40a2327ed650ac005c1023520b420b5c7c0290f3fa27"
+    },
+    "rcb_tests/public_test_cases/wrapper_respond_to.json": {
+      "mode": 420,
+      "sha256": "a21b6512c8f71e0571f44d4bd30033e443c03f598e8c0ff2a497bdddbcc58571"
+    },
+    "rcb_tests/stdout/public_test_cases/borrow@000.txt": {
+      "mode": 420,
+      "sha256": "0b6531f987965bdbbeeb6bbb91b99be3bfa9f42efc785f388bbbf3f871ce989b"
+    },
+    "rcb_tests/stdout/public_test_cases/borrow@001.txt": {
+      "mode": 420,
+      "sha256": "0b6531f987965bdbbeeb6bbb91b99be3bfa9f42efc785f388bbbf3f871ce989b"
+    },
+    "rcb_tests/stdout/public_test_cases/borrow@002.txt": {
+      "mode": 420,
+      "sha256": "0b6531f987965bdbbeeb6bbb91b99be3bfa9f42efc785f388bbbf3f871ce989b"
+    },
+    "rcb_tests/stdout/public_test_cases/edge_cases@000.txt": {
+      "mode": 420,
+      "sha256": "5936d1e4531de32ba4f07d8f01ca59b81d25f106f3fc5093269caa8a38164852"
+    },
+    "rcb_tests/stdout/public_test_cases/edge_cases@001.txt": {
+      "mode": 420,
+      "sha256": "f2c6a65457b23cd72e778cdf7b077dfee1da1034be77ea9962c9ab3e671dcac4"
+    },
+    "rcb_tests/stdout/public_test_cases/error_in_block@000.txt": {
+      "mode": 420,
+      "sha256": "67ecb9ab4fdbd2a10bc5f20390cfe4ce4d7a7a304ba2f8399983be1f448a8283"
+    },
+    "rcb_tests/stdout/public_test_cases/reentrancy@000.txt": {
+      "mode": 420,
+      "sha256": "86306361b422bfa066a68246613cae13fcfde0c971e72a4ddc3bc4d3469431d7"
+    },
+    "rcb_tests/stdout/public_test_cases/sequential_reuse@000.txt": {
+      "mode": 420,
+      "sha256": "0b0397cdea47fbbc9b91f682afeecfaf7fb2abcf57e16c2a2912142550cc1a6c"
+    },
+    "rcb_tests/stdout/public_test_cases/sequential_reuse@001.txt": {
+      "mode": 420,
+      "sha256": "0b0397cdea47fbbc9b91f682afeecfaf7fb2abcf57e16c2a2912142550cc1a6c"
+    },
+    "rcb_tests/stdout/public_test_cases/sequential_reuse@002.txt": {
+      "mode": 420,
+      "sha256": "0b0397cdea47fbbc9b91f682afeecfaf7fb2abcf57e16c2a2912142550cc1a6c"
+    },
+    "rcb_tests/stdout/public_test_cases/timeout@000.txt": {
+      "mode": 420,
+      "sha256": "e65d3700b43662298e8650e9f97a29f7ab3336aa2412bee5b6ace8b6c104c8fd"
+    },
+    "rcb_tests/stdout/public_test_cases/timeout@001.txt": {
+      "mode": 420,
+      "sha256": "e65d3700b43662298e8650e9f97a29f7ab3336aa2412bee5b6ace8b6c104c8fd"
+    },
+    "rcb_tests/stdout/public_test_cases/wrapper_forward@000.txt": {
+      "mode": 420,
+      "sha256": "13aa677ab5a5764ce95793b0b17715194cb33ecb4a904e9a09b8b4d49aa2960f"
+    },
+    "rcb_tests/stdout/public_test_cases/wrapper_forward@001.txt": {
+      "mode": 420,
+      "sha256": "700e4747fcbe9b7104dcef19e6e0de229699c52aa342dc91f6f605d42dec90e9"
+    },
+    "rcb_tests/stdout/public_test_cases/wrapper_forward@002.txt": {
+      "mode": 420,
+      "sha256": "4acc04c539721434efebf383b7e64742536457ee161e29fbfd3b373800b1a819"
+    },
+    "rcb_tests/stdout/public_test_cases/wrapper_respond_to@000.txt": {
+      "mode": 420,
+      "sha256": "a6e1bbbb14ca7d4756507ebe183bba0b2b5470e13cbe09fe1cc15702a39aab77"
+    },
+    "rcb_tests/test.sh": {
+      "mode": 493,
+      "sha256": "792cb37135b3936ab6d89096df0365dbb7ea093daf3f5f3ce2f0fd379569cff0"
+    },
+    "start.md": {
+      "mode": 420,
+      "sha256": "820f3b824e6c54df6f5c5afef87a97b4ffdf8a51647b082b529b3473959e184b"
+    }
+  },
+  "group": "C",
+  "image_tag": "realcode/003:env-355b6fa2",
+  "repeat": 2,
+  "run_id": "b5f7c2891c9949cbbadbd4c53854bca9",
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 239488,
+    "cost_usd": 1.0706890000000002,
+    "input_tokens": 38114,
+    "output_tokens": 28501,
+    "turns": 28,
+    "wall_seconds": 499.4980691669916
+  }
+}

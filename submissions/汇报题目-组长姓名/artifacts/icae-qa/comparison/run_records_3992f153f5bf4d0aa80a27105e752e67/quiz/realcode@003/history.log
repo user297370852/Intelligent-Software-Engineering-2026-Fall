@@ -1,0 +1,35 @@
+2026-10-24 18:28:11	Q002	FAIL	判分(set_match)：缺失项: nested passthru with_return ；多余/错拼项: borrow proxy reentrant ；作答摘要：action borrow reuse proxy respond_to timeout reentrant
+2026-10-24 18:28:21	Q001	FAIL	判分(set_match)：缺失项: increment ops ；多余/错拼项: args method raise ；作答摘要：action size iterations timeout hold names method args raise
+2026-10-24 18:28:43	Q004	FAIL	判分(byte_equal)：第 1 字符起不一致：标准「count=10
+unique=1」vs 作答「true」；作答摘要：true
+2026-10-24 18:28:50	Q006	PASS	判分(byte_equal)：逐字节一致；作答摘要：with=true work=true do_magic=true do_lots_of_magic=false
+2026-10-24 18:29:01	Q007	FAIL	判分(byte_equal)：第 1 字符起不一致：标准「error=timeout
+recovered=」vs 作答「timeout=true
+error=Timeo」；作答摘要：timeout=true error=TimeoutError message=Timeout waiting for a connection
+2026-10-24 18:29:06	Q007	PASS(re)	判分(byte_equal)：逐字节一致；作答摘要：error=timeout recovered=true
+2026-10-24 18:29:09	Q002	PASS(re)	判分(set_match)：集合完全一致；作答摘要：action nested passthru respond_to reuse timeout with_return
+2026-10-24 18:29:11	Q001	PASS(re)	判分(set_match)：集合完全一致；作答摘要：action hold increment iterations names ops size timeout
+2026-10-24 18:32:50	Q003	FAIL	判分(byte_equal)：第 1 字符起不一致：标准「value=1」vs 作答「returned=true
+reused=tru」；作答摘要：returned=true reused=true
+2026-10-24 18:32:58	Q003	PASS(re)	判分(byte_equal)：逐字节一致；作答摘要：value=1
+2026-10-24 18:33:00	Q005	FAIL	判分(byte_equal)：第 7 字符起不一致：标准「1
+value=2
+value=5
+value=」vs 作答「3」；作答摘要：value=3
+2026-10-24 18:33:29	Q008	FAIL	判分(byte_equal)：第 1 字符起不一致：标准「calls=inner,outer,other」vs 作答「same=true」；作答摘要：same=true
+2026-10-24 18:33:38	Q008	PASS(re)	判分(byte_equal)：逐字节一致；作答摘要：calls=inner,outer,other
+2026-10-24 18:33:40	Q005	PASS(re)	判分(byte_equal)：逐字节一致；作答摘要：value=1 value=2 value=5 value=6
+2026-10-24 18:39:10	Q003	VERIFY-PASS	代码对质：feature1_block_return 实际输出与 golden 逐字节一致
+2026-10-24 18:39:10	Q004	VERIFY-PASS	代码对质：feature2_reuse_identity 实际输出与 golden 逐字节一致
+2026-10-24 18:39:10	Q005	VERIFY-FAIL	代码对质：feature3_wrapper_passthru 不一致（cmp: EOF on rcb_tests/stdout/qa_verify_Q005/feature3_wrapper_passthru@000.txt）——必须修代码与自建用例
+2026-10-24 18:39:10	Q006	VERIFY-PASS	代码对质：feature4_wrapper_respond_to 实际输出与 golden 逐字节一致
+2026-10-24 18:39:11	Q007	VERIFY-PASS	代码对质：feature5_timeout 实际输出与 golden 逐字节一致
+2026-10-24 18:39:11	Q008	VERIFY-PASS	代码对质：feature6_nested_reentrant 实际输出与 golden 逐字节一致
+2026-10-24 18:40:05	Q003	VERIFY-PASS	代码对质：feature1_block_return 实际输出与 golden 逐字节一致
+2026-10-24 18:40:05	Q004	VERIFY-PASS	代码对质：feature2_reuse_identity 实际输出与 golden 逐字节一致
+2026-10-24 18:40:05	Q005	VERIFY-PASS	代码对质：feature3_wrapper_passthru 实际输出与 golden 逐字节一致
+2026-10-24 18:40:05	Q006	VERIFY-PASS	代码对质：feature4_wrapper_respond_to 实际输出与 golden 逐字节一致
+2026-10-24 18:40:06	Q007	VERIFY-PASS	代码对质：feature5_timeout 实际输出与 golden 逐字节一致
+2026-10-24 18:40:06	Q008	VERIFY-PASS	代码对质：feature6_nested_reentrant 实际输出与 golden 逐字节一致
+2026-10-24 18:40:31	Q009	FAIL	判分(keyword)：未命中的必要要点: wrap；作答摘要：ConnectionPool.new(size:, timeout:) ConnectionPool#with { |conn| ... } ConnectionPool#checkout ConnectionPool#checkin ConnectionPool#available ConnectionPool::TimeoutError ConnectionPool::Wrapper#with
+2026-10-24 18:40:40	Q009	PASS(re)	判分(keyword)：全部要点命中；作答摘要：ConnectionPool.new(size:, timeout:) — builds the pool with a fixed size and a wait timeout ConnectionPool#wrap — returns the transparent proxy (Wrapper) for a pooled resource ConnectionPool#with { |co

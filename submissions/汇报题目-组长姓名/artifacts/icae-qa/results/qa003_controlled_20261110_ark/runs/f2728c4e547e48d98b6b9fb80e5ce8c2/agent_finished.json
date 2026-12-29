@@ -1,0 +1,111 @@
+{
+  "agent_ended_at": "2026-11-09T17:29:44.064481+00:00",
+  "agent_status": "completed",
+  "code_hashes": {
+    "Gemfile": {
+      "mode": 420,
+      "sha256": "294458e80a0980eb9e30cf15065aa0a9312a2d26e3d0d8b6f429a69f963c62f0"
+    },
+    "lib/actions.rb": {
+      "mode": 420,
+      "sha256": "0bdcbb80fa0c9b8e850093a859f886d4a2f9749bfde7bcb66bda1e9c49bca44f"
+    },
+    "lib/connection_pool.rb": {
+      "mode": 420,
+      "sha256": "5dedb671e9971cd15da75b732e398860c7c871d2e70049d40e0d5a7b195a8c8e"
+    },
+    "lib/counter_connection.rb": {
+      "mode": 420,
+      "sha256": "a7f7b60c501bd53f8a292bd57bb1a773447360d8030e59e1fa0a36d3bccaf02c"
+    },
+    "lib/output_formatter.rb": {
+      "mode": 420,
+      "sha256": "81c55b076f66cddb0001a9fa3e702f6642e541702085daf79aa6ec6fbb2b6d50"
+    },
+    "lib/timed_queue.rb": {
+      "mode": 420,
+      "sha256": "8a6f5d6f9ad1286b80a535e828fd750b86026e801a992446126f28ba466029d4"
+    },
+    "lib/wrapper.rb": {
+      "mode": 420,
+      "sha256": "c0f27c8a2888670f067a729a8f2a20d5567a452dd758620ea1c4aefc4c5abe90"
+    },
+    "rcb_tests/dispatcher/dispatcher.rb": {
+      "mode": 420,
+      "sha256": "387a9f8646f385a82f7d94b433818ee7b48c74e023f21675d4292879f298a64a"
+    },
+    "rcb_tests/public_test_cases/feature1_block_return.json": {
+      "mode": 420,
+      "sha256": "d177d42f631d38c59425fe285ac5ea5ba4fed3947cc42f2ef8698e427819c401"
+    },
+    "rcb_tests/public_test_cases/feature2_reuse_identity.json": {
+      "mode": 420,
+      "sha256": "ff123df612d8cb5a06361d9a6f69e972e0b50c79f2c8dc15bfe9c41e93385c51"
+    },
+    "rcb_tests/public_test_cases/feature3_wrapper_passthru.json": {
+      "mode": 420,
+      "sha256": "e2b8701c4fd8d44affa425bd45213a5c4ea5fd79b2d51ee2512e7d909fc43dc5"
+    },
+    "rcb_tests/public_test_cases/feature4_wrapper_respond_to.json": {
+      "mode": 420,
+      "sha256": "cbc1c8d653d8d1bb8459d667f9a82706328746eec5334b2bec62adeda677c9a9"
+    },
+    "rcb_tests/public_test_cases/feature5_nested.json": {
+      "mode": 420,
+      "sha256": "f0c6795f0cfffac17e486007074522605f6ea7ca8bae032fdb19a30774c7e286"
+    },
+    "rcb_tests/public_test_cases/feature6_timeout.json": {
+      "mode": 420,
+      "sha256": "41f1c659cb020746dd52a1a612543befef2bd52e8357c012d433ca810a827bd4"
+    },
+    "rcb_tests/runner.rb": {
+      "mode": 420,
+      "sha256": "522033feada42e4abaa9d0e9583432b54843c36fbc5f80f6fc9e82814f3d50b1"
+    },
+    "rcb_tests/stdout/public_test_cases/feature1_block_return@000.txt": {
+      "mode": 420,
+      "sha256": "1e6c40f2abc83e89f48c8825a08aa12c77263fc596ede8096c11fa917f41e925"
+    },
+    "rcb_tests/stdout/public_test_cases/feature2_reuse_identity@000.txt": {
+      "mode": 420,
+      "sha256": "45ddfb8315911d718a647822860b9b2c146ef3cfc69aada4343d085e5da1c9b4"
+    },
+    "rcb_tests/stdout/public_test_cases/feature3_wrapper_passthru@000.txt": {
+      "mode": 420,
+      "sha256": "9db53927d056944647f13ae1414012ba17c8d7445c73df8c47804de723aefabb"
+    },
+    "rcb_tests/stdout/public_test_cases/feature4_wrapper_respond_to@000.txt": {
+      "mode": 420,
+      "sha256": "cdcd3a35fda4b0b662e8a962cc5d1641aab3fc6c79b388c0bf655da6f99d5997"
+    },
+    "rcb_tests/stdout/public_test_cases/feature5_nested@000.txt": {
+      "mode": 420,
+      "sha256": "86306361b422bfa066a68246613cae13fcfde0c971e72a4ddc3bc4d3469431d7"
+    },
+    "rcb_tests/stdout/public_test_cases/feature6_timeout@000.txt": {
+      "mode": 420,
+      "sha256": "e65d3700b43662298e8650e9f97a29f7ab3336aa2412bee5b6ace8b6c104c8fd"
+    },
+    "rcb_tests/test.sh": {
+      "mode": 493,
+      "sha256": "17f71cc800f6b46a0fd0136d96e413d52546fbf2ea233745e083e32cfd9fe1a9"
+    },
+    "start.md": {
+      "mode": 420,
+      "sha256": "820f3b824e6c54df6f5c5afef87a97b4ffdf8a51647b082b529b3473959e184b"
+    }
+  },
+  "group": "D",
+  "image_tag": "realcode/003:env-355b6fa2",
+  "repeat": 2,
+  "run_id": "f2728c4e547e48d98b6b9fb80e5ce8c2",
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 495872,
+    "cost_usd": 1.266996,
+    "input_tokens": 45455,
+    "output_tokens": 30561,
+    "turns": 38,
+    "wall_seconds": 555.0957382080087
+  }
+}

@@ -1,0 +1,721 @@
+{
+  "batch_dir": "/Users/yeliu/Repository/course-2026fall/submissions/汇报题目-组长姓名/artifacts/icae-qa/results/qa003_controlled_20261110_ark",
+  "complete": true,
+  "config": {
+    "alias": "realcode@003",
+    "channel": "ark",
+    "cost_usd": "unknown",
+    "critic": false,
+    "denominators": {
+      "enhanced": 18,
+      "hidden": 8,
+      "public_visible": 6
+    },
+    "endpoint": {
+      "base_url": "https://ark.cn-beijing.volces.com/api/plan",
+      "model": "glm-5.3-flash"
+    },
+    "env_mode": "Ruby",
+    "evaluation_network": "unchanged official evaluate_repo policy",
+    "max_turns": 80,
+    "model": "GLM-5.3-Flash",
+    "network": "none",
+    "oracle": false,
+    "repeats": 3,
+    "results_root": "/Users/yeliu/Repository/ICAE/ICAE-EVAL/results",
+    "retries": 0,
+    "scoring": "after_all_15_agents_end",
+    "seed": 20261109,
+    "tar_path": "/Users/yeliu/Repository/ICAE/ICAE-EVAL/docker_lang_official/ruby_3.2.tar",
+    "timeout_seconds": 2700,
+    "tools": "final_phase_only"
+  },
+  "failed": false,
+  "groups": {
+    "A": {
+      "enhanced": {
+        "passed": 0,
+        "rate": 0.0,
+        "total": 54
+      },
+      "hidden": {
+        "passed": 0,
+        "rate": 0.0,
+        "total": 24
+      },
+      "overall_hidden_enhanced": {
+        "passed": 0,
+        "rate": 0.0,
+        "total": 78
+      },
+      "planned_runs": 3,
+      "public_visible": {
+        "passed": 0,
+        "rate": 0.0,
+        "total": 18
+      },
+      "scored_runs": 3
+    },
+    "B": {
+      "enhanced": {
+        "passed": 0,
+        "rate": 0.0,
+        "total": 54
+      },
+      "hidden": {
+        "passed": 0,
+        "rate": 0.0,
+        "total": 24
+      },
+      "overall_hidden_enhanced": {
+        "passed": 0,
+        "rate": 0.0,
+        "total": 78
+      },
+      "planned_runs": 3,
+      "public_visible": {
+        "passed": 0,
+        "rate": 0.0,
+        "total": 18
+      },
+      "scored_runs": 3
+    },
+    "C": {
+      "enhanced": {
+        "passed": 2,
+        "rate": 0.037037037037037035,
+        "total": 54
+      },
+      "hidden": {
+        "passed": 1,
+        "rate": 0.041666666666666664,
+        "total": 24
+      },
+      "overall_hidden_enhanced": {
+        "passed": 3,
+        "rate": 0.038461538461538464,
+        "total": 78
+      },
+      "planned_runs": 3,
+      "public_visible": {
+        "passed": 1,
+        "rate": 0.05555555555555555,
+        "total": 18
+      },
+      "scored_runs": 3
+    },
+    "D": {
+      "enhanced": {
+        "passed": 28,
+        "rate": 0.5185185185185185,
+        "total": 54
+      },
+      "hidden": {
+        "passed": 14,
+        "rate": 0.5833333333333334,
+        "total": 24
+      },
+      "overall_hidden_enhanced": {
+        "passed": 42,
+        "rate": 0.5384615384615384,
+        "total": 78
+      },
+      "planned_runs": 3,
+      "public_visible": {
+        "passed": 10,
+        "rate": 0.5555555555555556,
+        "total": 18
+      },
+      "scored_runs": 3
+    },
+    "E": {
+      "enhanced": {
+        "passed": 42,
+        "rate": 0.7777777777777778,
+        "total": 54
+      },
+      "hidden": {
+        "passed": 20,
+        "rate": 0.8333333333333334,
+        "total": 24
+      },
+      "overall_hidden_enhanced": {
+        "passed": 62,
+        "rate": 0.7948717948717948,
+        "total": 78
+      },
+      "planned_runs": 3,
+      "public_visible": {
+        "passed": 14,
+        "rate": 0.7777777777777778,
+        "total": 18
+      },
+      "scored_runs": 3
+    }
+  },
+  "notes": [
+    "Public 6, hidden 8, enhanced 18 per run; Overall excludes public (26).",
+    "Missing/infrastructure-failed runs are not silently scored as zero.",
+    "All 15 agents end before official scoring; no scores return to any model.",
+    "Development: network none, only own code mount; scoring uses unchanged official policy.",
+    "No Oracle/Critic, retry, fallback, or channel rotation. Unknown usage/cost stays unknown."
+  ],
+  "runs": [
+    {
+      "agent_status": "completed",
+      "group": "D",
+      "repeat": 1,
+      "run_id": "d74e42e386e040889d9a61bda37452dc",
+      "scores": {
+        "enhanced": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 18
+        },
+        "hidden": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 8
+        },
+        "overall_hidden_enhanced": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 26
+        },
+        "public_visible": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 6
+        }
+      },
+      "usage": {
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 612800,
+        "cost_usd": 1.6526500000000006,
+        "input_tokens": 61200,
+        "output_tokens": 39550,
+        "turns": 46,
+        "wall_seconds": 782.6729837500025
+      }
+    },
+    {
+      "agent_status": "completed",
+      "group": "C",
+      "repeat": 1,
+      "run_id": "bd9b007d983441fa9446d3b5fb1d0d61",
+      "scores": {
+        "enhanced": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 18
+        },
+        "hidden": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 8
+        },
+        "overall_hidden_enhanced": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 26
+        },
+        "public_visible": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 6
+        }
+      },
+      "usage": {
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 384448,
+        "cost_usd": 1.0297890000000003,
+        "input_tokens": 34798,
+        "output_tokens": 23804,
+        "turns": 52,
+        "wall_seconds": 464.85261562498636
+      }
+    },
+    {
+      "agent_status": "completed",
+      "group": "E",
+      "repeat": 1,
+      "run_id": "9758a80b7ede4dbaa0d283b43f46f517",
+      "scores": {
+        "enhanced": {
+          "passed": 14,
+          "rate": 0.7777777777777778,
+          "total": 18
+        },
+        "hidden": {
+          "passed": 6,
+          "rate": 0.75,
+          "total": 8
+        },
+        "overall_hidden_enhanced": {
+          "passed": 20,
+          "rate": 0.7692307692307693,
+          "total": 26
+        },
+        "public_visible": {
+          "passed": 4,
+          "rate": 0.6666666666666666,
+          "total": 6
+        }
+      },
+      "usage": {
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 347648,
+        "cost_usd": 1.2762189999999998,
+        "input_tokens": 81522,
+        "output_tokens": 26926,
+        "turns": 35,
+        "wall_seconds": 511.77671241702046
+      }
+    },
+    {
+      "agent_status": "completed",
+      "group": "A",
+      "repeat": 1,
+      "run_id": "6364314199ee4435956d5a2dd7731d46",
+      "scores": {
+        "enhanced": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 18
+        },
+        "hidden": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 8
+        },
+        "overall_hidden_enhanced": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 26
+        },
+        "public_visible": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 6
+        }
+      },
+      "usage": {
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 540864,
+        "cost_usd": 1.342362,
+        "input_tokens": 54801,
+        "output_tokens": 29855,
+        "turns": 43,
+        "wall_seconds": 579.5713894579967
+      }
+    },
+    {
+      "agent_status": "completed",
+      "group": "B",
+      "repeat": 1,
+      "run_id": "97416b4814734eb39a1017cb6bf3036d",
+      "scores": {
+        "enhanced": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 18
+        },
+        "hidden": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 8
+        },
+        "overall_hidden_enhanced": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 26
+        },
+        "public_visible": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 6
+        }
+      },
+      "usage": {
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 354368,
+        "cost_usd": 0.9326290000000002,
+        "input_tokens": 35997,
+        "output_tokens": 21812,
+        "turns": 43,
+        "wall_seconds": 415.76443887501955
+      }
+    },
+    {
+      "agent_status": "completed",
+      "group": "A",
+      "repeat": 2,
+      "run_id": "e24aa7a0be144d419dcc4cc6e4fe8ca5",
+      "scores": {
+        "enhanced": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 18
+        },
+        "hidden": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 8
+        },
+        "overall_hidden_enhanced": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 26
+        },
+        "public_visible": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 6
+        }
+      },
+      "usage": {
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 249856,
+        "cost_usd": 1.0929879999999998,
+        "input_tokens": 39347,
+        "output_tokens": 28637,
+        "turns": 27,
+        "wall_seconds": 527.4009824169916
+      }
+    },
+    {
+      "agent_status": "completed",
+      "group": "C",
+      "repeat": 2,
+      "run_id": "b5f7c2891c9949cbbadbd4c53854bca9",
+      "scores": {
+        "enhanced": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 18
+        },
+        "hidden": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 8
+        },
+        "overall_hidden_enhanced": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 26
+        },
+        "public_visible": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 6
+        }
+      },
+      "usage": {
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 239488,
+        "cost_usd": 1.0706890000000002,
+        "input_tokens": 38114,
+        "output_tokens": 28501,
+        "turns": 28,
+        "wall_seconds": 499.4980691669916
+      }
+    },
+    {
+      "agent_status": "completed",
+      "group": "D",
+      "repeat": 2,
+      "run_id": "f2728c4e547e48d98b6b9fb80e5ce8c2",
+      "scores": {
+        "enhanced": {
+          "passed": 14,
+          "rate": 0.7777777777777778,
+          "total": 18
+        },
+        "hidden": {
+          "passed": 7,
+          "rate": 0.875,
+          "total": 8
+        },
+        "overall_hidden_enhanced": {
+          "passed": 21,
+          "rate": 0.8076923076923077,
+          "total": 26
+        },
+        "public_visible": {
+          "passed": 5,
+          "rate": 0.8333333333333334,
+          "total": 6
+        }
+      },
+      "usage": {
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 495872,
+        "cost_usd": 1.266996,
+        "input_tokens": 45455,
+        "output_tokens": 30561,
+        "turns": 38,
+        "wall_seconds": 555.0957382080087
+      }
+    },
+    {
+      "agent_status": "completed",
+      "group": "B",
+      "repeat": 2,
+      "run_id": "29ee5a96a90a4658a29ebd4422b43154",
+      "scores": {
+        "enhanced": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 18
+        },
+        "hidden": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 8
+        },
+        "overall_hidden_enhanced": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 26
+        },
+        "public_visible": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 6
+        }
+      },
+      "usage": {
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 220544,
+        "cost_usd": 1.068162,
+        "input_tokens": 40106,
+        "output_tokens": 29508,
+        "turns": 24,
+        "wall_seconds": 530.7557132079965
+      }
+    },
+    {
+      "agent_status": "completed",
+      "group": "E",
+      "repeat": 2,
+      "run_id": "e15403614ce840a7b4ec30e9086fe782",
+      "scores": {
+        "enhanced": {
+          "passed": 14,
+          "rate": 0.7777777777777778,
+          "total": 18
+        },
+        "hidden": {
+          "passed": 7,
+          "rate": 0.875,
+          "total": 8
+        },
+        "overall_hidden_enhanced": {
+          "passed": 21,
+          "rate": 0.8076923076923077,
+          "total": 26
+        },
+        "public_visible": {
+          "passed": 5,
+          "rate": 0.8333333333333334,
+          "total": 6
+        }
+      },
+      "usage": {
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 599616,
+        "cost_usd": 1.6463430000000001,
+        "input_tokens": 55325,
+        "output_tokens": 41915,
+        "turns": 48,
+        "wall_seconds": 819.9608061249892
+      }
+    },
+    {
+      "agent_status": "completed",
+      "group": "C",
+      "repeat": 3,
+      "run_id": "8dc5e1f230294f8394599dc436d0b6c7",
+      "scores": {
+        "enhanced": {
+          "passed": 2,
+          "rate": 0.1111111111111111,
+          "total": 18
+        },
+        "hidden": {
+          "passed": 1,
+          "rate": 0.125,
+          "total": 8
+        },
+        "overall_hidden_enhanced": {
+          "passed": 3,
+          "rate": 0.11538461538461539,
+          "total": 26
+        },
+        "public_visible": {
+          "passed": 1,
+          "rate": 0.16666666666666666,
+          "total": 6
+        }
+      },
+      "usage": {
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 444864,
+        "cost_usd": 1.551557,
+        "input_tokens": 57225,
+        "output_tokens": 38756,
+        "turns": 40,
+        "wall_seconds": 757.489113165997
+      }
+    },
+    {
+      "agent_status": "completed",
+      "group": "D",
+      "repeat": 3,
+      "run_id": "5db1b0d415a240fc801243d8e03512d2",
+      "scores": {
+        "enhanced": {
+          "passed": 14,
+          "rate": 0.7777777777777778,
+          "total": 18
+        },
+        "hidden": {
+          "passed": 7,
+          "rate": 0.875,
+          "total": 8
+        },
+        "overall_hidden_enhanced": {
+          "passed": 21,
+          "rate": 0.8076923076923077,
+          "total": 26
+        },
+        "public_visible": {
+          "passed": 5,
+          "rate": 0.8333333333333334,
+          "total": 6
+        }
+      },
+      "usage": {
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 361984,
+        "cost_usd": 1.1496570000000002,
+        "input_tokens": 42681,
+        "output_tokens": 28491,
+        "turns": 27,
+        "wall_seconds": 545.2414114999992
+      }
+    },
+    {
+      "agent_status": "completed",
+      "group": "E",
+      "repeat": 3,
+      "run_id": "23669518f1264199bdb214c97909d17e",
+      "scores": {
+        "enhanced": {
+          "passed": 14,
+          "rate": 0.7777777777777778,
+          "total": 18
+        },
+        "hidden": {
+          "passed": 7,
+          "rate": 0.875,
+          "total": 8
+        },
+        "overall_hidden_enhanced": {
+          "passed": 21,
+          "rate": 0.8076923076923077,
+          "total": 26
+        },
+        "public_visible": {
+          "passed": 5,
+          "rate": 0.8333333333333334,
+          "total": 6
+        }
+      },
+      "usage": {
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 325248,
+        "cost_usd": 0.9645839999999999,
+        "input_tokens": 35720,
+        "output_tokens": 23741,
+        "turns": 38,
+        "wall_seconds": 415.4304142080073
+      }
+    },
+    {
+      "agent_status": "completed",
+      "group": "A",
+      "repeat": 3,
+      "run_id": "e706f41ce19e421888938b544ca229fe",
+      "scores": {
+        "enhanced": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 18
+        },
+        "hidden": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 8
+        },
+        "overall_hidden_enhanced": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 26
+        },
+        "public_visible": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 6
+        }
+      },
+      "usage": {
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 366528,
+        "cost_usd": 1.1880089999999999,
+        "input_tokens": 43179,
+        "output_tokens": 29125,
+        "turns": 37,
+        "wall_seconds": 523.7099850829982
+      }
+    },
+    {
+      "agent_status": "completed",
+      "group": "B",
+      "repeat": 3,
+      "run_id": "7bbd5437afde4127a6c3dd6ad9af71b2",
+      "scores": {
+        "enhanced": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 18
+        },
+        "hidden": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 8
+        },
+        "overall_hidden_enhanced": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 26
+        },
+        "public_visible": {
+          "passed": 0,
+          "rate": 0.0,
+          "total": 6
+        }
+      },
+      "usage": {
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 276032,
+        "cost_usd": 0.9011059999999999,
+        "input_tokens": 33703,
+        "output_tokens": 21801,
+        "turns": 32,
+        "wall_seconds": 398.9714910000039
+      }
+    }
+  ],
+  "schema": 1
+}

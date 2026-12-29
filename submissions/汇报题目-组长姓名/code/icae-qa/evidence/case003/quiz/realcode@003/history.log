@@ -1,0 +1,14 @@
+2026-10-24 14:10:29	Q002	FAIL	判分(set_match)：缺失项: nested ；多余/错拼项: 无；作答摘要：action with_return reuse passthru respond_to timeout
+2026-10-24 14:10:34	Q002	PASS(re)	判分(set_match)：集合完全一致；作答摘要：action with_return reuse nested passthru respond_to timeout
+2026-10-24 14:10:39	Q004	FAIL	判分(byte_equal)：第 1 字符起不一致：标准「count=10
+unique=1」vs 作答「unique=1」；作答摘要：unique=1
+2026-10-24 14:10:44	Q004	PASS(re)	判分(byte_equal)：逐字节一致；作答摘要：count=10 unique=1
+2026-10-24 14:10:46	Q003	FAIL	判分(byte_equal)：第 1 字符起不一致：标准「value=1」vs 作答「result=1」；作答摘要：result=1
+2026-10-24 14:10:48	Q003	PASS(re)	判分(byte_equal)：逐字节一致；作答摘要：value=1
+2026-10-24 14:11:01	Q006	FAIL	判分(byte_equal)：第 52 字符起不一致：标准「false」vs 作答「true」；作答摘要：with=true work=true do_magic=true do_lots_of_magic=true
+2026-10-24 14:11:11	Q006	PASS(re)	判分(byte_equal)：逐字节一致；作答摘要：with=true work=true do_magic=true do_lots_of_magic=false
+2026-10-24 14:11:16	Q005	FAIL	判分(byte_equal)：第 1 字符起不一致：标准「value=1
+value=2
+value=5
+」vs 作答「results=1,2,5,6」；作答摘要：results=1,2,5,6
+2026-10-24 14:11:23	Q005	PASS(re)	判分(byte_equal)：逐字节一致；作答摘要：value=1 value=2 value=5 value=6

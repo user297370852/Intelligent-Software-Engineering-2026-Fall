@@ -1,0 +1,17 @@
+{
+  "completed_agent_run_ids": [
+    "395ec723f6614898bbeaab6a38e482a0",
+    "bee4961296b54524a6dbbd6bec49fc0f",
+    "80b2bbce48394fb8ab2bb249a8140411",
+    "e004dbac18ff4905ac2b5fc6360177ec",
+    "5160b48c477b4b2cb5eed59515eaadf8",
+    "4d3babacaf37441fa94a81969a9873d0",
+    "0cc6361016fb4137801c29b1d2d18389",
+    "f15081b4212d461586bd3ea8cd3faa7f",
+    "ae5a0edf695b4001b2d4f9103409b412"
+  ],
+  "error_type": "ExperimentError",
+  "failed_at": "2026-11-09T09:15:17.734557+00:00",
+  "retry": false,
+  "run_id": "e5dd2d8b5c4c44f9b9592316b0f0a294"
+}

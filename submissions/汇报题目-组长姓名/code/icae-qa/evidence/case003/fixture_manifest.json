@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "run_id": "7fc4c9f9a05347689b189531c769ed05",
+  "source_trajectory": "trajectory/realcode_003.jsonl",
+  "through_line": 4508,
+  "trajectory_prefix_sha256": "df43b1a94c102c9d92f0f1621dd68aa8e0adc0494dda73b45e8dbf6decd2220e",
+  "event_count": 53,
+  "files": [
+    "realcode@003/start.md",
+    "quiz/realcode@003/history.log",
+    ".qa-bank/realcode@003/records/history.log",
+    ".qa-bank/realcode@003/questions/Q002.md",
+    ".qa-bank/realcode@003/questions/Q006.md",
+    ".qa-bank/realcode@003/questions/Q004.md",
+    ".qa-bank/realcode@003/questions/Q003.md",
+    ".qa-bank/realcode@003/questions/Q005.md"
+  ]
+}

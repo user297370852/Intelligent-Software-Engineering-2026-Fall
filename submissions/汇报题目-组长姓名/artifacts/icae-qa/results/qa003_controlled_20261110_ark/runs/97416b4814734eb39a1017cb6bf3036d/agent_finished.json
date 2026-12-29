@@ -1,0 +1,155 @@
+{
+  "agent_ended_at": "2026-11-09T17:03:21.407885+00:00",
+  "agent_status": "completed",
+  "code_hashes": {
+    "Gemfile": {
+      "mode": 420,
+      "sha256": "d1e0dc94ea93fd742ae4355ae5d1d5b62fc90a8fb5ab5692cad7ff6f42723bad"
+    },
+    "lib/connection_pool.rb": {
+      "mode": 420,
+      "sha256": "5802d5e2fbc0bc1233ffac9b1ec52830a556c3f2613066cfde9c2f5e788b9c45"
+    },
+    "lib/timed_queue.rb": {
+      "mode": 420,
+      "sha256": "c3d2194a3420560f6a7aea1b9e63c2055ae3bd9082fe57eeec2ca959f7f6c10d"
+    },
+    "lib/wrapper.rb": {
+      "mode": 420,
+      "sha256": "5cbd4948c5226e31da39a66761128125cedeb5ba1334fbe8e2f5644b32231835"
+    },
+    "rcb_tests/dispatcher/actions.rb": {
+      "mode": 420,
+      "sha256": "4a0de83008d38d292ff86e310a8ce4d5a44a263ed4796a499e74b5ce1af93b8c"
+    },
+    "rcb_tests/dispatcher/dispatcher.rb": {
+      "mode": 420,
+      "sha256": "bdf9ac57e5f638a66ead9e714928fb99e1f27521750781d2286aa1e41f624bac"
+    },
+    "rcb_tests/dispatcher/fake_connection.rb": {
+      "mode": 420,
+      "sha256": "a9e5719229151809b865d8096f20f0efd0a170eb38336bd1ab1b61a2fae42d60"
+    },
+    "rcb_tests/public_test_cases/block_error.json": {
+      "mode": 420,
+      "sha256": "15ca303d5a7422ffa809a445a2de05c2357130b68278b47edb7f74fcbf635ec8"
+    },
+    "rcb_tests/public_test_cases/forward_call.json": {
+      "mode": 420,
+      "sha256": "e1a40d6084ac52c1ff65a54b93873bf149e0b960b91cd53d5b81f5d3a1509cac"
+    },
+    "rcb_tests/public_test_cases/nested_reentrancy.json": {
+      "mode": 420,
+      "sha256": "f0b32a4e3edc1323c242dceff766b903d2c7860d26dd30b4374e8ce55969df88"
+    },
+    "rcb_tests/public_test_cases/sequential_reuse.json": {
+      "mode": 420,
+      "sha256": "d770cecf18ddf05526fc445deb86ede29435c8cd62eefa3d0087f9021453bdbe"
+    },
+    "rcb_tests/public_test_cases/timeout.json": {
+      "mode": 420,
+      "sha256": "4abfd2fefdecde68d197bbac3fb822a41cbec331aa94e6569bc330d6a771e934"
+    },
+    "rcb_tests/public_test_cases/wrapper_respond_to.json": {
+      "mode": 420,
+      "sha256": "0ed714d4b0fcd3283f2b337b47bdfea7b87ec80892e5cbf0eb8133cd64013661"
+    },
+    "rcb_tests/run_cases.rb": {
+      "mode": 420,
+      "sha256": "6412a3742950174e076e50d3b3f5608bb8458bbd91fa9fd86ff16e03ec18e6d7"
+    },
+    "rcb_tests/smoke_test_cases/probe.json": {
+      "mode": 420,
+      "sha256": "4f2d3b86da9428a5fe49b3018021ba2019a26602b29d8f92a4c7081600fc8485"
+    },
+    "rcb_tests/stdout/public_test_cases/block_error@000.txt": {
+      "mode": 420,
+      "sha256": "77e80ae040b12c9675f6102053f13c0002d0de9b5c5af6ec60a6d6b9120e554c"
+    },
+    "rcb_tests/stdout/public_test_cases/block_error@001.txt": {
+      "mode": 420,
+      "sha256": "77e80ae040b12c9675f6102053f13c0002d0de9b5c5af6ec60a6d6b9120e554c"
+    },
+    "rcb_tests/stdout/public_test_cases/forward_call@000.txt": {
+      "mode": 420,
+      "sha256": "c3be20bf5d61f823434a59b57fd27a943f3151ef190df10fa9fe568a5281c08f"
+    },
+    "rcb_tests/stdout/public_test_cases/forward_call@001.txt": {
+      "mode": 420,
+      "sha256": "13aa677ab5a5764ce95793b0b17715194cb33ecb4a904e9a09b8b4d49aa2960f"
+    },
+    "rcb_tests/stdout/public_test_cases/forward_call@002.txt": {
+      "mode": 420,
+      "sha256": "3e385e50ff037c1dc994a333e6f42ad640f7b2c56858d7100ba96a82601f6a43"
+    },
+    "rcb_tests/stdout/public_test_cases/nested_reentrancy@000.txt": {
+      "mode": 420,
+      "sha256": "86306361b422bfa066a68246613cae13fcfde0c971e72a4ddc3bc4d3469431d7"
+    },
+    "rcb_tests/stdout/public_test_cases/nested_reentrancy@001.txt": {
+      "mode": 420,
+      "sha256": "86306361b422bfa066a68246613cae13fcfde0c971e72a4ddc3bc4d3469431d7"
+    },
+    "rcb_tests/stdout/public_test_cases/sequential_reuse@000.txt": {
+      "mode": 420,
+      "sha256": "0b0397cdea47fbbc9b91f682afeecfaf7fb2abcf57e16c2a2912142550cc1a6c"
+    },
+    "rcb_tests/stdout/public_test_cases/sequential_reuse@001.txt": {
+      "mode": 420,
+      "sha256": "0b0397cdea47fbbc9b91f682afeecfaf7fb2abcf57e16c2a2912142550cc1a6c"
+    },
+    "rcb_tests/stdout/public_test_cases/sequential_reuse@002.txt": {
+      "mode": 420,
+      "sha256": "0b0397cdea47fbbc9b91f682afeecfaf7fb2abcf57e16c2a2912142550cc1a6c"
+    },
+    "rcb_tests/stdout/public_test_cases/timeout@000.txt": {
+      "mode": 420,
+      "sha256": "e65d3700b43662298e8650e9f97a29f7ab3336aa2412bee5b6ace8b6c104c8fd"
+    },
+    "rcb_tests/stdout/public_test_cases/timeout@001.txt": {
+      "mode": 420,
+      "sha256": "e65d3700b43662298e8650e9f97a29f7ab3336aa2412bee5b6ace8b6c104c8fd"
+    },
+    "rcb_tests/stdout/public_test_cases/timeout@002.txt": {
+      "mode": 420,
+      "sha256": "e65d3700b43662298e8650e9f97a29f7ab3336aa2412bee5b6ace8b6c104c8fd"
+    },
+    "rcb_tests/stdout/public_test_cases/wrapper_respond_to@000.txt": {
+      "mode": 420,
+      "sha256": "9e38687ec10b6d723da4bf3416657a10e1da2911296991aff703ecab6543dd3f"
+    },
+    "rcb_tests/stdout/public_test_cases/wrapper_respond_to@001.txt": {
+      "mode": 420,
+      "sha256": "14fcbddf8183c7a6b17fc0ebb133f9a8e2c456cd98a08b09cd5fd094ee799139"
+    },
+    "rcb_tests/stdout/public_test_cases/wrapper_respond_to@002.txt": {
+      "mode": 420,
+      "sha256": "1c8b33c45831f473223b904607deeb5f55e490de653add904e704ebaaced1ee9"
+    },
+    "rcb_tests/stdout/public_test_cases/wrapper_respond_to@003.txt": {
+      "mode": 420,
+      "sha256": "4bf8a007b12758f887538caefdcf6736c9b2e7b0575e981a1d0d24ddb91c434c"
+    },
+    "rcb_tests/test.sh": {
+      "mode": 493,
+      "sha256": "c1059ee0932990aa9adcda58990c7f43fdc3030e3a51d84cc638d40cf1216aed"
+    },
+    "start.md": {
+      "mode": 420,
+      "sha256": "820f3b824e6c54df6f5c5afef87a97b4ffdf8a51647b082b529b3473959e184b"
+    }
+  },
+  "group": "B",
+  "image_tag": "realcode/003:env-355b6fa2",
+  "repeat": 1,
+  "run_id": "97416b4814734eb39a1017cb6bf3036d",
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 354368,
+    "cost_usd": 0.9326290000000002,
+    "input_tokens": 35997,
+    "output_tokens": 21812,
+    "turns": 43,
+    "wall_seconds": 415.76443887501955
+  }
+}
